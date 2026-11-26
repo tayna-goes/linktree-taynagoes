@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Tayna Goes Web | Links</title>
+  <meta name="description" content="Todos os links de @taynagoes.web em um só lugar.">
+  <meta name="theme-color" content="#0b1f26">
+
+  <!-- Prévia ao compartilhar o link -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Tayna Goes Web | Links">
+  <meta property="og:description" content="Todos os meus links em um só lugar.">
+
+  <link rel="icon" type="image/png" href="icone.png">
+  <link rel="apple-touch-icon" href="icone.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="fundo" aria-hidden="true"><i></i><i></i></div>
+
+  <main class="pagina">
+    <button class="compartilhar" id="compartilhar" type="button" aria-label="Compartilhar página">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4m0 0L8 8m4-4 4 4M5 12v7h14v-7"/></svg>
+    </button>
+
+    <header class="perfil">
+      <h1 class="marca">
+        <span class="so-leitor">Tayna Goes Web</span>
+        <svg class="teclado" viewBox="224 592 1492 526" aria-hidden="true">
+          <defs>
+            <linearGradient id="azul" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#50cbf6"/><stop offset="1" stop-color="#6c80ff"/>
+            </linearGradient>
+            <linearGradient id="rosa" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#f2559f"/><stop offset="1" stop-color="#ec4099"/>
+            </linearGradient>
+          </defs>
+          <g class="tecla tecla-t">
+            <rect x="240" y="682" width="386" height="332" rx="73" fill="#3e4cd1"/>
+            <g class="topo">
+              <rect x="240" y="609" width="386" height="359" rx="73" fill="url(#azul)"/>
+              <rect x="267" y="632" width="333" height="305" rx="50" fill="#fff" opacity=".15"/>
+              <path fill="#0b1f26" d="M370 693H496V725H453V856H413V725H370Z"/>
+            </g>
+          </g>
+          <g class="tecla tecla-g">
+            <rect x="676" y="682" width="386" height="332" rx="73" fill="#3e4cd1"/>
+            <g class="topo">
+              <rect x="676" y="609" width="386" height="359" rx="73" fill="url(#azul)"/>
+              <rect x="703" y="632" width="333" height="305" rx="50" fill="#fff" opacity=".15"/>
+              <path fill="#0b1f26" d="M903.5 744.5C897.5 734 886 728 871.5 728C846 728 829 746.5 829 774.5C829 804 846.5 822 874.5 822C894 822 908 811.5 914 793.5H864V764H950V801C945 817 935.5 830.5 921.5 841C907.5 851.5 891 857 871.5 857C855.5 857 841 853.5 828.5 846.5C816 839.5 806 829.5 799 817C792 804.5 788.5 790 788.5 774.5C788.5 758.5 792 744 799 731.5C806 718.5 816 708.5 828.5 701.5C841 694.5 855.5 691 871.5 691C891 691 908 696 921.5 705.5C935 715 943.5 728 947.5 744.5Z"/>
+            </g>
+          </g>
+          <g class="tecla tecla-enter">
+            <rect class="onda" x="1113" y="609" width="579" height="359" rx="73"/>
+            <rect x="1113" y="682" width="579" height="332" rx="73" fill="#a92466"/>
+            <g class="topo">
+              <rect x="1113" y="609" width="579" height="359" rx="73" fill="url(#rosa)"/>
+              <rect x="1140" y="632" width="526" height="305" rx="50" fill="#fff" opacity=".15"/>
+              <path fill="none" stroke="#fff" stroke-width="31" stroke-linecap="round" stroke-linejoin="round" d="M1522 721V817H1283M1345 755L1283 817L1345 879"/>
+            </g>
+          </g>
+          <g class="cursor">
+            <g class="cursor-flutua">
+              <path fill="#fff" stroke="#0b1f26" stroke-width="16.5" stroke-linejoin="round" d="M1542 875.5L1692 1005H1627L1663.5 1086L1627 1102L1590.5 1017L1542 1062Z"/>
+            </g>
+          </g>
+        </svg>
+        <img class="nome" src="nome.png" width="900" height="80" alt="">
+      </h1>
+      <a class="arroba" id="arroba" href="https://www.instagram.com/taynagoes.web/" target="_blank" rel="noopener">@taynagoes.web</a>
+      <p class="bio" id="bio"></p>
+    </header>
+
+    <nav aria-label="Meus links">
+      <ul class="links" id="links"></ul>
+    </nav>
+
+    <noscript>
+      <p class="bio"><a href="https://www.instagram.com/taynagoes.web/">Me siga no Instagram</a></p>
+    </noscript>
+
+    <footer>© <span id="ano"></span> Tayna Goes Web</footer>
+  </main>
+
+  <p class="aviso" id="aviso" role="status" aria-live="polite"></p>
+
+  <script src="script.js"></script>
+</body>
+</html>
